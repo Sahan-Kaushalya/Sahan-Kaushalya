@@ -25,7 +25,14 @@ jobs:
           card: stats
           options: username=${{ github.repository_owner }}&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=algolia&locale=en&hide_border=false
           path: dist/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.PROFILE_STATS_TOKEN }}
+
+      - name: Stop if the card contains an error
+        run: |
+          if grep -q "Something went wrong" dist/stats.svg; then
+            cat dist/stats.svg
+            exit 1
+          fi
 
       - name: Push stats.svg to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0

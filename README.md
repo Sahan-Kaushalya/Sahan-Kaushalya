@@ -228,14 +228,16 @@
 <table align="center">
   <tr>
     <td align="center" valign="top">
-      <h3>🔴 Now Playing</h3>
-      <a href="https://open.spotify.com/user/31w2paxib5vp5wnb6i2vki6xf2hi">
-        <img width="300" alt="Spotify now playing" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31w2paxib5vp5wnb6i2vki6xf2hi&cover_image=true&theme=default&show_offline=true&background_color=0d1117&bar_color=22d3ee" />
-      </a>
+     <p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31w2paxib5vp5wnb6i2vki6xf2hi&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31w2paxib5vp5wnb6i2vki6xf2hi&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=false&profanity=true&hide_remaster=true&bar_color=53b14f&bar_color_cover=true">
+  </a>
+</p>
     </td>
     <td align="center" valign="top">
-      <h3>🕘 Recently Played</h3>
-      <img width="420" alt="Spotify recently played" src="https://spotify-recently-played-readme.vercel.app/api?user=31w2paxib5vp5wnb6i2vki6xf2hi&unique=1&width=420&theme=algolia" />
+      <a href="https://open.spotify.com/user/31w2paxib5vp5wnb6i2vki6xf2hi">
+  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31w2paxib5vp5wnb6i2vki6xf2hi&amp;count=8&amp;width=580&amp;radius=19&amp;profile=off&amp;username=off&amp;footer=wave" alt="Spotify recently played" width="580" />
+</a>
     </td>
   </tr>
 </table>

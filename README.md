@@ -214,7 +214,7 @@
     </picture>
   </p>
 
-  <h2>🔝 Top Contributed Repo :</h2>
+<h2 align="center">🔝 Top Contributed Repos</h2>
   <p align="center">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github-contributor-stats.vercel.app/api?username=Sahan-Kaushalya&limit=5&theme=algolia&combine_all_yearly_contributions=true">
@@ -222,16 +222,24 @@
       <img src="https://github-contributor-stats.vercel.app/api?username=Sahan-Kaushalya&limit=5&theme=default&combine_all_yearly_contributions=true">
     </picture>
   </p>
-
-## 🎶 Spotify recently played :
-
-<p align="center">
-  <img 
-    src="https://spotify-recently-played-readme.vercel.app/api?user=31w2paxib5vp5wnb6i2vki6xf2hi&unique=1&width=600&theme=algolia" 
-    width="600" 
-    alt="Spotify Recently Played">
-</p>
-
+ 
+<h2 align="center">🎶 My Spotify</h2>
+ 
+<table align="center">
+  <tr>
+    <td align="center" valign="top">
+      <h3>🔴 Now Playing</h3>
+      <a href="https://open.spotify.com/user/31w2paxib5vp5wnb6i2vki6xf2hi">
+        <img width="300" alt="Spotify now playing" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31w2paxib5vp5wnb6i2vki6xf2hi&cover_image=true&theme=default&show_offline=true&background_color=0d1117&bar_color=22d3ee" />
+      </a>
+    </td>
+    <td align="center" valign="top">
+      <h3>🕘 Recently Played</h3>
+      <img width="420" alt="Spotify recently played" src="https://spotify-recently-played-readme.vercel.app/api?user=31w2paxib5vp5wnb6i2vki6xf2hi&unique=1&width=420&theme=algolia" />
+    </td>
+  </tr>
+</table>
+ 
 ---
 
 <p align="center">

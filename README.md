@@ -229,9 +229,11 @@
   <tr>
     <td align="center" valign="top">
      <p align="center">
+ <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31w2paxib5vp5wnb6i2vki6xf2hi&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31w2paxib5vp5wnb6i2vki6xf2hi&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=false&profanity=true&hide_remaster=true&bar_color=53b14f&bar_color_cover=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31w2paxib5vp5wnb6i2vki6xf2hi&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=true&hide_remaster=true&bar_color=53b14f&bar_color_cover=true">
   </a>
+</p>
 </p>
     </td>
     <td align="center" valign="top">
